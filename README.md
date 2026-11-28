@@ -90,6 +90,7 @@ ExcursionCultural{nombre = Patrimonio Jesuita e Iglesias Chiloe Continental, dur
 ---
  
 **Repositorio GitHub:** https://github.com/LancerClass7/LlanquihueTourApp-S6
+
 **Fecha de entrega:** 28-11-2026
  
 ---
